@@ -1,0 +1,65 @@
+body {
+background-color: #ffe4f0;
+padding: 20px;
+}
+
+h1 {
+font-size: 40px;
+text-align: center;
+color: #ff69b4;
+font-family: 'Comic Sans MS', cursive;
+margin-bottom: 20px;
+text-shadow: 2px 2px 4px rgba(255, 182, 193, 0.5);
+}
+
+h2 {
+font-size: 28px;
+text-align: center;
+color: #ff1493;
+font-family: 'Comic Sans MS', cursive;
+margin-top: 30px;
+}
+
+h3 {
+font-size: 24px;
+text-align: left;
+color: #ff85c1;
+font-family: 'Comic Sans MS', cursive;
+margin-top: 20px;
+}
+
+p {
+font-size: 18px;
+text-align: left;
+font-family: Arial, sans-serif;
+color: #d946a6;
+line-height: 1.8;
+margin-bottom: 15px;
+}
+
+img {
+display: block;
+margin: 30px auto;
+max-width: 100%;
+width: 600px;
+border-radius: 25px;
+box-shadow: 0 6px 12px rgba(255, 105, 180, 0.4);
+border: 5px solid #ffb6c1;
+}
+
+a {
+color: #ff1493;
+text-decoration: none;
+font-weight: bold;
+}
+
+a:hover {
+color: #ff69b4;
+text-decoration: underline;
+}
+
+.gif-container {
+width: 400px;
+margin: 30px auto;
+text-align: center;
+}
